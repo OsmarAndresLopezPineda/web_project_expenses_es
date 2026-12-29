@@ -1,76 +1,43 @@
-# TripleTen web_project_expenses
+# Proyecto: TripleTen Expenses Tracker
 
-En este proyecto nos encargamos de la logica de la programacion detras de un sitio web que calcula tus "Saldo total" en base a tu "presuspuesto" y "tu lista de gastos".
-Este proyecto dispone de las siguientes funciones:
+Aplicación web para la gestión y seguimiento de gastos personales, desarrollada como parte del programa de Desarrollo Web de TripleTen.
 
-- 1.Presupuesto: Que el usuario modificar y el cual interactua con el saldo total.
-- 2.Estadisticas Generales: En la cual se muestran:
-  - 2.1.Gastos Totales: En base a la suma de todos los gastos de la "Lista de Gastos".
-  - 2.2.Gato Promedio: Que la division entre los "Gatos Totales" y el numero de elementos en la "Lista de Gatos".
-  - 2.3.Saldo: Qu es resultado de la diferencia entre el "Presupuesto y los "Gatos Totales".
-- 3.Categoria mas Grande: Que recorre todo el Array del la "Lista de Gatos" y te indica cual es el gasto mas grande.
-- 4.Estadisticas por categoria: Que te muestra todas las categorias y te indica el "Gasto Total" de cada categoria.
-- 5.Lista de Gastos: Que te muestra una lista con todos los gatos y en la cuel se pueden eliminar los gastos en la x.
-- 6.Nuevo Gatos: Que te permite añadir nuevos gastos a una de las "Categorias" disponibles.
-- 7.Borrar Todo: Que reinicia la pagina y restablece todas las secciones por defecto.
+El proyecto utiliza JavaScript para implementar la lógica de programación, permitiendo administrar un presupuesto, registrar y eliminar gastos, calcular saldos y generar estadísticas generales y por categoría.
+
+Se aplican fundamentos de programación como variables, operadores, estructuras condicionales, ciclos, funciones y manipulación de arrays para procesar información y actualizar los resultados de manera dinámica.
 
 ## Características del proyecto
 
-- ## 1.Uso de JavaScript basico:
-  - 1.1.Agregar JavaScript a una página web.
-  - 1.2.Mostrar información con JavaScript.
-    - document.write();
-    - console.log();
-  - 1.3.Comentarios.
-  - 1.4.Números y operadores aritméticos.
-  - 1.5.Strings.
-  - 1.6.Tipos de datos primitivos: con Typeof():
-    - string, number, boolean, null y undefined.
-  - 1.7.Declaracion de Variables:
-    - let y const.
-- ## 2.Condicionales y bucles:
-  - 2.1.Operadores de comparación:
-    - "> mayor que"
-    - "< menor que"
-    - ">= mayor o igual que"
-    - "<= menor o igual que"
-    - "== igualdad"
-    - "!= desigualdad"
-    - "=== estricta igualdad"
-    - "!== estricta desigualdad"
-  - 2.2.Sentencias condicionales.
-    - if, else if, else.
-  - 2.3.Operadores lógicos:
-    - " (&&) lógico AND"
-    - " (||) lógico OR"
-    - " (!) lógico NOT"
-  - 2.3.Incrementos y operaciones abreviadas:
-    - ++ Aumenta el valor en 1: i++
-    - -- Disminuye el valor en 1: i--
-    - += N Aumenta el valor en N: i += 2
-    - -= N Disminuye el valor en N: i -= 5
-  - 2.4.Bucles e iteración:
-    - while (condición) {}
-    - for (inicialización; condición; incremento) {}
-  - 2.5.Controlar bucles: condiciones, omisiones y detenciones
-    - Continue.
-    - Break.
-- ## 3.Arrays.
-  - 3.1.Operaciones básicas con arrays:
-    - Crear array: let arr = []; | let randomData = ["papas", 12, [], undefined, false];
-    - Llamar array: groceries[0]; // "papas"
-    - Re-asignar array: groceries[0] = "pretzels"; | groceries[0]; // "pretzels"
-    - Número de elementos en un array: anArray.length.
-  - 3.2.Iterar sobre arrays:
-    - const grades = [72, 64, 89];
-    - for (let i = 0; i < grades.length; i++) {
-      - console.log(`Iteración ${i}: la calificación es ${grades[i]}`);
-    - }
-  - 3.3.Cómo agregar y eliminar elementos de un array:
-    - push();
-    - pop();
-  - 3.4.Arrays anidados"
-    - "let array[[]]";
-    - "array[][];"
-- ## 4.Funciones.
-- ## 5.Depuración.
+- HTML5 y CSS3.
+- JavaScript (ES6).
+- Variables y tipos de datos.
+- Operadores aritméticos y lógicos.
+- Estructuras condicionales.
+- Bucles e iteraciones.
+- Funciones.
+- Manipulación e iteración de arrays.
+- Operaciones CRUD básicas sobre gastos.
+- Cálculos y estadísticas dinámicas.
+- Depuración de código.
+
+## Funcionalidades principales
+
+- **Gestión de presupuesto:** establecer y modificar el presupuesto disponible.
+- **Registro de gastos:** agregar y eliminar gastos por categoría.
+- **Estadísticas generales:** consultar gastos totales, gasto promedio y saldo disponible.
+- **Análisis por categorías:** visualizar los gastos acumulados en cada categoría.
+- **Mayor gasto:** identificar el gasto individual de mayor valor.
+- **Restablecimiento:** reiniciar los datos de la aplicación.
+
+## Planes de mejora
+
+- Implementar almacenamiento local mediante LocalStorage para conservar los datos.
+- Mejorar la organización del código mediante módulos y funciones reutilizables.
+- Incorporar validaciones para evitar registros incorrectos.
+- Mejorar la experiencia de usuario y adaptar la interfaz a dispositivos móviles.
+
+## Enlaces al proyecto
+
+[Ver proyecto web](https://osmarandreslopezpineda.github.io/web_project_expenses_es/)
+
+[Ver repositorio en GitHub](https://github.com/OsmarAndresLopezPineda/web_project_expenses_es/)
